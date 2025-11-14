@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Villa des Merveilles",
+    "price": "477,043",
+    "detail": "Biyem-assi Camp Sic. Kamdem Pulo, 555-555,(4-Rooms, 1-parlor, 1-kitchen, 3-Bathrooms)",
+    "image": "./r1.png"
+  },
+  {
+    "name": "Garden City",
+    "price": "667,353",
+    "detail": "Biyem-assi No.215, Ludovic Kenfack, 555-555,(5-Rooms, 2-parlor, 1-kitchen, 3-Bathrooms)",
+    "image": "./r2.png"
+  },
+  {
+    "name": "Duplex",
+    "price": "357,853",
+    "detail": "Biyem-assi Block A7, Fotso Cabrel, 555-555,(6-Rooms, 1-parlor, 1-kitchen, 4-Bathrooms)",
+    "image": "./r3.png"
+  },
+  {
+    "name": "La Casa",
+    "price": "477,043",
+    "detail": "Carrefour Biyem-assi, James, 555-555,(4-Rooms, 2-parlor, 1-kitchen, 4-Bathrooms)",
+    "image": "./r1.png"
+  },
+  {
+    "name": "Asatti Garde",
+    "price": "966,353",
+    "detail": "Biyem-assi Lycee, Eric Ful, 555-555,(4-Rooms, 1-parlor, 1-kitchen, 3-Bathrooms)",
+    "image": "./r2.png"
+  },
+  {
+    "name": "Citadel",
+    "price": "735,853",
+    "detail": "Biyem-assi Lycee, Chris Paul, 555-555,(4-Rooms, 1-parlor, 1-kitchen, 4-Bathrooms)",
+    "image": "./r3.png"
+  }
+]

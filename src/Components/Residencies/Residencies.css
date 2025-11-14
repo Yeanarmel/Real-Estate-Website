@@ -1,0 +1,181 @@
+.r-container{
+    overflow: hidden;
+    position: relative;
+}
+
+
+.r-head{
+    margin-bottom: 2rem;
+}
+.r-card{
+    gap: 0.6rem;
+    padding: 1rem;
+    border-radius: 10px;
+    max-width: max-content;
+    margin: auto;
+    transition: all 300ms ease-in;
+}
+.r-card>img{
+    width: 100%;
+    max-width: 15rem;
+}
+.r-card>:nth-child(2){
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.r-card>:nth-child(3){
+    font-size: 1.5rem;
+}
+.r-card>:nth-child(4){
+    font-size: 0.7rem;
+    width: 15rem;
+}
+
+.r-card:hover{
+    scale: 1.025;
+    cursor: pointer;
+    background: -moz-linear-gradient(
+        180deg,
+        rgba 255, 255, 255, 0 0%,
+        rgba 136, 160, 255, 0.46 217.91%,);
+box-shadow: 0px 72px 49px -51px rgba(136, 160, 255, 0.21);;
+}
+
+.swiper-horizontal{
+    overflow: visible;
+}
+
+.r-button{
+    position: absolute;
+    gap: 1rem;
+    top: -4rem;
+    right: 0;
+
+}
+
+.r-button button{
+    font-size: 1.2rem;
+    padding: 0.2rem 0.8rem;
+    color: blue;
+    border-color: rgb(33, 105, 163);
+
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 640px){
+  .r-head{
+    display: flex;
+    align-items: center;
+  }
+  .r-button{
+    position: initial;
+  }
+}
+
+/*
+.r-button>:nth-child(1){
+    background-color: beige;
+}
+
+.r-button>:nth-child(2){
+    box-shadow: black;
+}
+
+ Slider container with position relative for absolute positioned buttons
+.slider-container {
+    position: relative;
+    width: 100%;
+    margin: 2rem 0;
+  }
+
+  /* Base styles for navigation buttons
+  .slider-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    cursor: pointer;
+  }
+
+   Position the buttons
+  .slider-button.prev {
+    left: -20px;
+  }
+
+  .slider-button.next {
+    right: -20px;
+  }
+
+  Button styling
+  .nav-btn {
+    background-color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 2px solid var(--blue);
+    color: var(--blue);
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  .nav-btn:hover {
+    background-color: var(--blue);
+    color: white;
+  }
+
+  Make sure the slider has enough padding to show the buttons
+  .residencies-slider {
+    padding: 0 30px;
+  }
+
+  Make sure cards don't overflow on small screens
+  .r-card {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .r-card:hover {
+    transform: scale(1.02);
+  }
+
+  Make images consistent
+  .r-card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+Spacing for card content
+  .r-card-content {
+    padding: 1rem;
+  }
+
+Responsive adjustments
+  @media (max-width: 768px) {
+    .slider-button.prev {
+      left: 0;
+    }
+
+    .slider-button.next {
+      right: 0;
+    }
+
+    .residencies-slider {
+      padding: 0 40px;
+    }
+  }
+  */
+
